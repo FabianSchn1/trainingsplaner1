@@ -1,11 +1,12 @@
-# GitHub Pages — Repo: Settings → Pages → Build: „GitHub Actions“
-# Live-URL: https://<user>.github.io/<repository>/
+# App liegt in trainer-planer/ — Workflows müssen im Repo-ROOT unter .github/workflows/ liegen.
+# Pages: Settings → Build „GitHub Actions“
+# URL: https://<user>.github.io/<repo>/  (Repo-Name z. B. -bungskatalog)
 
 name: Deploy GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [main, master]
   workflow_dispatch:
 
 permissions:
@@ -20,6 +21,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: trainer-planer
     steps:
       - uses: actions/checkout@v4
 
@@ -27,6 +31,7 @@ jobs:
         with:
           node-version: "22"
           cache: npm
+          cache-dependency-path: trainer-planer/package-lock.json
 
       - name: Install & build
         env:
@@ -40,7 +45,7 @@ jobs:
 
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: trainer-planer/dist
 
   deploy:
     needs: build
