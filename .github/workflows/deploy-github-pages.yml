@@ -14,9 +14,10 @@ permissions:
   pages: write
   id-token: write
 
+# Parallele Läufe können zu doppelten „github-pages“-Artefakten führen → Deploy bricht ab
 concurrency:
   group: pages
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   build:
