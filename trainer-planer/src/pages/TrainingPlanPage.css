@@ -1,0 +1,392 @@
+.plan-page {
+  min-height: 100%;
+  padding: 20px 16px 40px;
+  font-family: "Inter", system-ui, sans-serif;
+  background: #eceff4;
+}
+
+.plan-page__inner {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.plan-header-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 1px 3px rgb(15 23 42 / 6%), 0 12px 28px rgb(15 23 42 / 8%);
+  padding: 20px 22px 18px;
+  margin-bottom: 8px;
+}
+
+.plan-header-card__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e2e8f0;
+  margin-bottom: 18px;
+}
+
+.plan-header-card__brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.plan-header-card__logo {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+}
+
+.plan-header__logo-svg {
+  width: 44px;
+  height: 44px;
+  display: block;
+}
+
+.plan-header-card__title {
+  margin: 0 0 4px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.plan-header-card__meta {
+  margin: 0;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.plan-header-card__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 16px 20px;
+}
+
+.plan-header-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.plan-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+  transition: filter 0.15s, background 0.15s;
+}
+
+.plan-btn--primary {
+  background: #1a66ff;
+  color: #fff;
+}
+
+.plan-btn--primary:hover {
+  filter: brightness(1.06);
+}
+
+.plan-btn--muted {
+  background: #f1f5f9;
+  color: #475569;
+  border: 1px solid #e2e8f0;
+}
+
+.plan-btn--muted:hover {
+  background: #e2e8f0;
+}
+
+.plan-btn--pdf svg {
+  flex-shrink: 0;
+}
+
+.plan-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.plan-field--date {
+  min-width: 200px;
+}
+
+.plan-field__label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.plan-field__input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.plan-field__icon {
+  position: absolute;
+  left: 12px;
+  color: #64748b;
+  pointer-events: none;
+}
+
+.plan-field__input {
+  height: 42px;
+  padding: 0 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  color: #0f172a;
+  background: #fff;
+  width: 100%;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.plan-field__input--date {
+  padding-left: 40px;
+  color-scheme: light;
+}
+
+.plan-field__input:focus,
+.plan-field__select:focus {
+  outline: none;
+  border-color: #1a66ff;
+  box-shadow: 0 0 0 3px rgb(26 102 255 / 15%);
+}
+
+.plan-field__select {
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  color: #0f172a;
+  background: #fff;
+  min-width: 100px;
+  cursor: pointer;
+}
+
+.plan-header-card__saved {
+  margin: 12px 0 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #15803d;
+}
+
+.plan-katalog-link {
+  margin: 0 0 16px;
+  font-size: 0.88rem;
+}
+
+.plan-katalog-link a {
+  color: #1a66ff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.plan-katalog-link a:hover {
+  text-decoration: underline;
+}
+
+.plan-blocks-heading {
+  margin: 0 0 14px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1e3a8a;
+}
+
+.plan-blocks {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.plan-block {
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgb(15 23 42 / 6%), 0 8px 20px rgb(15 23 42 / 6%);
+}
+
+.plan-block__head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  text-align: left;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  background: #e8f0fe;
+  border-bottom: 1px solid #dbeafe;
+  transition: background 0.15s;
+}
+
+.plan-block__head:hover {
+  background: #dbeafe;
+}
+
+.plan-block__head-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.plan-block__title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1e3a8a;
+}
+
+.plan-block__summary {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #475569;
+}
+
+.plan-block__toggle {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  background: rgb(255 255 255 / 65%);
+  border-radius: 8px;
+}
+
+.plan-block__body {
+  background: #fff;
+  padding: 16px 18px 14px;
+}
+
+.plan-exercise {
+  padding-bottom: 14px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.plan-exercise:last-of-type {
+  border-bottom: none;
+  margin-bottom: 12px;
+  padding-bottom: 0;
+}
+
+.plan-exercise__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr minmax(100px, 120px);
+  gap: 14px 16px;
+}
+
+@media (max-width: 720px) {
+  .plan-exercise__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .plan-header-card__actions {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .plan-btn {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+.plan-field--stack {
+  gap: 6px;
+}
+
+.plan-field--narrow {
+  max-width: 140px;
+}
+
+@media (max-width: 720px) {
+  .plan-field--narrow {
+    max-width: none;
+  }
+}
+
+.plan-exercise__remove {
+  margin-top: 8px;
+  padding: 0;
+  border: none;
+  background: none;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #dc2626;
+  font-family: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.plan-exercise__remove:hover {
+  color: #b91c1c;
+}
+
+.plan-exercise__preview {
+  margin: 12px 0 0;
+  padding: 10px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.plan-exercise__preview img {
+  display: block;
+  max-width: 100%;
+  max-height: min(360px, 55vh);
+  height: auto;
+  margin: 0 auto;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.plan-exercise__preview-cap {
+  margin: 8px 0 0;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #64748b;
+  text-align: center;
+}
+
+.plan-block__add {
+  width: 100%;
+  margin-top: 4px;
+  padding: 12px 16px;
+  border: 2px dashed #1a66ff;
+  border-radius: 10px;
+  background: rgb(26 102 255 / 4%);
+  color: #1a66ff;
+  font-size: 0.92rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.plan-block__add:hover {
+  background: rgb(26 102 255 / 9%);
+}
