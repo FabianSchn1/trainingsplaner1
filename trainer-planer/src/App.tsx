@@ -1,10 +1,5 @@
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { RequireAuth } from "@/components/RequireAuth";
-import { Layout } from "@/components/Layout";
-import { LoginPage } from "@/pages/LoginPage";
-import { RegisterPage } from "@/pages/RegisterPage";
-import { TrainingPlanPage } from "@/pages/TrainingPlanPage";
-import { CatalogPage } from "@/pages/CatalogPage";
 
 /** GitHub Pages: Vite `base` → BASE_URL; Router erwartet basename ohne trailing slash */
 function routerBasename(): string | undefined {
@@ -12,6 +7,11 @@ function routerBasename(): string | undefined {
   if (raw === "/" || raw === "") return undefined;
   return raw.endsWith("/") ? raw.slice(0, -1) : raw;
 }
+import { Layout } from "@/components/Layout";
+import { LoginPage } from "@/pages/LoginPage";
+import { RegisterPage } from "@/pages/RegisterPage";
+import { TrainingPlanPage } from "@/pages/TrainingPlanPage";
+import { CatalogPage } from "@/pages/CatalogPage";
 
 export function App() {
   return (
